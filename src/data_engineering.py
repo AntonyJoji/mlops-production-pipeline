@@ -70,4 +70,4 @@ def run_data_engineering(config: dict) -> tuple[Path, Path]:
 
 if __name__ == "__main__":
     cfg = load_config()
-    run_data_engineering(cfg)
+    run_data_engineering(cfg) 

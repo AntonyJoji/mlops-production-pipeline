@@ -8,6 +8,7 @@ data_ingestion:
 
 data_engineering:
   processed_data_dir: "data/processed"
+  artifacts_dir: "artifacts"
   train_file_name: "train.csv"
   test_file_name: "test.csv"
   test_size: 0.2
