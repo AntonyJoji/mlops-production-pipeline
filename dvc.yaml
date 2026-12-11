@@ -1,0 +1,21 @@
+﻿stages:
+  data_ingestion:
+    cmd: python -m src.data_ingestion
+    deps:
+      - src/data_ingestion.py
+      - configs/config.yaml
+    outs:
+      - data/raw/ingested_data.csv
+
+  data_engineering:
+    cmd: python -m src.data_engineering
+    deps:
+      - src/data_engineering.py
+      - data/raw/ingested_data.csv
+      - configs/config.yaml
+    outs:
+      - data/processed/train.csv
+      - data/processed/test.csv
+    metrics:
+      - artifacts/data_quality_report.json:
+          cache: false

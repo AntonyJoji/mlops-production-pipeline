@@ -1,0 +1,18 @@
+schema: '2.0'
+stages:
+  data_ingestion:
+    cmd: python -m src.data_ingestion
+    deps:
+    - path: configs/config.yaml
+      hash: md5
+      md5: 1566a5e55204f3b2d961ae5e2d79a7a6
+      size: 463
+    - path: src/data_ingestion.py
+      hash: md5
+      md5: 2d175cbc43db962b33cddeeb1624b502
+      size: 1981
+    outs:
+    - path: data/raw/ingested_data.csv
+      hash: md5
+      md5: fc76958057274e390166abe8584fadb5
+      size: 95779
