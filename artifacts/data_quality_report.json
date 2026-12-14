@@ -1,0 +1,45 @@
+{
+    "initial_rows": 891,
+    "final_rows": 891,
+    "duplicates_removed": 0,
+    "dropped_columns": [
+        "Name",
+        "Ticket",
+        "Cabin"
+    ],
+    "nulls_before_imputation": {
+        "Age": 177,
+        "Cabin": 687,
+        "Embarked": 2
+    },
+    "final_features": [
+        "entity_id",
+        "PassengerId",
+        "Survived",
+        "Pclass",
+        "Sex",
+        "Age",
+        "SibSp",
+        "Parch",
+        "Fare",
+        "event_timestamp",
+        "Embarked_Q",
+        "Embarked_S"
+    ],
+    "train_shape": [
+        712,
+        12
+    ],
+    "test_shape": [
+        179,
+        12
+    ],
+    "train_target_distribution": {
+        "0": 0.6166,
+        "1": 0.3834
+    },
+    "test_target_distribution": {
+        "0": 0.6145,
+        "1": 0.3855
+    }
+}

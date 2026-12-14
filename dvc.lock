@@ -16,3 +16,31 @@ stages:
       hash: md5
       md5: fc76958057274e390166abe8584fadb5
       size: 95779
+  data_engineering:
+    cmd: python -m src.data_engineering
+    deps:
+    - path: configs/config.yaml
+      hash: md5
+      md5: 1566a5e55204f3b2d961ae5e2d79a7a6
+      size: 463
+    - path: data/raw/ingested_data.csv
+      hash: md5
+      md5: fc76958057274e390166abe8584fadb5
+      size: 95779
+    - path: src/data_engineering.py
+      hash: md5
+      md5: fa83e0541fcfaa729bfda4d0798acd05
+      size: 4012
+    outs:
+    - path: artifacts/data_quality_report.json
+      hash: md5
+      md5: 019173008a3c2910c92fce1bf60a240d
+      size: 840
+    - path: data/processed/test.csv
+      hash: md5
+      md5: 48b5406eb65d4aa8777f2746f43f4b90
+      size: 12031
+    - path: data/processed/train.csv
+      hash: md5
+      md5: 6650afe6ca50117a9ea405e6366f6a42
+      size: 47702
